@@ -1,0 +1,16 @@
+[
+  {
+    "id":1,
+    "company":"TCS",
+    "role":"Software Developer",
+    "package":"7 LPA",
+    "date":"20 July 2026"
+  },
+  {
+    "id":2,
+    "company":"Concentrix",
+    "role":"Customer Support",
+    "package":"3.5 LPA",
+    "date":"25 July 2026"
+  }
+]
